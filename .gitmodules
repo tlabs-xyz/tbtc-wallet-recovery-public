@@ -1,0 +1,4 @@
+[submodule "third_party/keep-core"]
+	path = third_party/keep-core
+	url = https://github.com/threshold-network/keep-core.git
+	shallow = true

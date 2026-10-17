@@ -1,0 +1,8 @@
+# Built binary
+/tbtc-recovery
+
+# Operational files: never commit key files, signatures or transactions
+*key*.json
+signatures*.json
+*.json.tmp
+*.hex
