@@ -69,7 +69,10 @@ go test ./...          # includes a ~2 minute end-to-end signing test
 ```
 
 Go 1.24 or later. If you cloned without submodules, run
-`git submodule update --init`. keep-core is pinned at `b6964c86b`, the latest
+`git submodule update --init`. The submodule is shallow; if git cannot find
+the pinned commit, fetch it directly with
+`git -C third_party/keep-core fetch --depth 1 origin b6964c86bc79085fd85126e6fc886869eca55c82`
+followed by `git submodule update`. keep-core is pinned at `b6964c86b`, the latest
 public commit (7 October 2026). The share file format did not change in
 v2.7.0, so storage written by v2.7.0 nodes is read as is.
 
