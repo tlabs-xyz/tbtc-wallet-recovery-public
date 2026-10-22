@@ -2,6 +2,8 @@ module github.com/tlabs-xyz/tbtc-wallet-recovery
 
 go 1.24.0
 
+toolchain go1.26.10
+
 require (
 	github.com/bnb-chain/tss-lib v1.3.5
 	github.com/btcsuite/btcd v0.24.2

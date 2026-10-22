@@ -68,7 +68,9 @@ go build -o tbtc-recovery ./cmd/tbtc-recovery
 go test ./...          # includes a ~2 minute end-to-end signing test
 ```
 
-Go 1.24 or later. If you cloned without submodules, run
+Go 1.24 or later, with the `toolchain go1.26.10` line in `go.mod` selecting
+the compiler (the `go` command downloads it if it is missing). If you cloned
+without submodules, run
 `git submodule update --init`. The submodule is shallow; if git cannot find
 the pinned commit, fetch it directly with
 `git -C third_party/keep-core fetch --depth 1 origin b6964c86bc79085fd85126e6fc886869eca55c82`
